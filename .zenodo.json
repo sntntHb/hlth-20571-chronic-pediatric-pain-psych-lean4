@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20571: Psychological Interventions for Chronic Pediatric Pain and Digital Family Access",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20571: Psychological Interventions for Chronic Pediatric Pain (Hermann, Pain Management 2011)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "pediatric-pain",
+    "behavioral-medicine",
+    "child-mental-health",
+    "hlth-20571"
+  ]
+}
